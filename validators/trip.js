@@ -1,5 +1,5 @@
 import { body } from "express-validator";
-import validate from "./validate";
+import validate from "./validate.js";
 
 export const createTripValidator = [
     body('title')
